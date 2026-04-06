@@ -1,0 +1,13 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-[#0f172a] via-[#020617] to-[#020617] text-black;
+}
+
+body {
+  background: url("/your-image.jpg") no-repeat center center/cover;
+}
+
